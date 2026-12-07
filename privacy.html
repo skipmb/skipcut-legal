@@ -27,7 +27,7 @@
 <li><strong>Your content:</strong> clips, recordings, images, audio, subtitles, editing projects and finished videos.</li>
 <li><strong>Settings and records:</strong> streamer lists, campaign and earnings entries you type, publication queue, event and error logs.</li>
 <li><strong>Connected accounts:</strong> account identifier, name, connection date and status, and your own notes about the account.</li>
-<li><strong>Publications:</strong> caption, hashtags, privacy setting, schedule, status, post ID, post link and statistics.</li>
+<li><strong>Publications:</strong> caption, hashtags, privacy setting, schedule, status, post ID, post link and statistics. For TikTok also the creator nickname and username, your comment, Duet and Stitch choices, your commercial content disclosure and the time you agreed to send the video.</li>
 <li><strong>Credentials:</strong> application keys you enter and OAuth tokens issued to you.</li>
 </ul>
 
@@ -43,16 +43,16 @@
 <h2>4. TikTok data SkipCut receives</h2>
 <ul>
 <li>Your <code>open_id</code> and display name, to identify the connected account.</li>
-<li>Before a direct post: your creator username and the privacy levels available to you. The username is used to build the link to the published post.</li>
+<li>For direct posting, when you fill in the post form and again before the post is sent: your creator nickname, username and avatar, the privacy levels available to you, whether comments, Duet and Stitch are available, and the longest video you may post. The avatar is not stored; your browser loads it from TikTok's servers to show it in the form.</li>
 <li>The processing status of a post and, when public, its post ID.</li>
-<li>View, like, comment and share counts of videos published through SkipCut. These are saved as dated snapshots so that you can see changes over time, and are refreshed periodically while the application is running.</li>
+<li>View, like, comment and share counts of videos published through SkipCut, including posts you finished yourself and whose link you added to SkipCut. These are saved as dated snapshots so that you can see changes over time, and are refreshed periodically while the application is running.</li>
 </ul>
 <p>SkipCut does not read your followers, messages or the content of comments. TikTok data is used only for the features described here. It is not used for advertising or profiling and is not shared with anyone by the developer.</p>
 
 <h2>5. Publishing with the TikTok Content Posting API</h2>
-<p>Publishing happens for videos you add to the queue, immediately or at the time you schedule. SkipCut then sends data directly from your computer to TikTok:</p>
+<p>Publishing happens only for videos you add to the queue and agree to send, separately for each account, immediately or at the time you schedule. If the video file changes after you agreed, it is not sent. SkipCut sends data directly from your computer to TikTok:</p>
 <ul>
-<li><strong>Direct Post:</strong> the video file, caption, chosen privacy level, comment, Duet and Stitch settings, and the branded content (paid partnership) flag when it applies.</li>
+<li><strong>Direct Post:</strong> the video file, caption, chosen privacy level, comment, Duet and Stitch settings, and your commercial content disclosure ("Your brand" and "Branded content").</li>
 <li><strong>Send to inbox:</strong> the video file only; you complete the post in the TikTok app.</li>
 </ul>
 <p>Once uploaded, the video and related data are handled by TikTok under the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</p>
@@ -79,8 +79,8 @@
 
 <h2>9. Disconnecting TikTok and revoking permissions</h2>
 <ol>
-<li>In SkipCut, open the TikTok section and disconnect the account. This deletes its tokens from Windows Credential Manager. The account name, ID, publication history and statistics remain in the local database.</li>
-<li>Disconnecting in SkipCut does not revoke the permission at TikTok. To revoke it, remove the application in the TikTok app under your security and permissions settings for apps and services.</li>
+<li>In SkipCut, open the TikTok section and disconnect the account. SkipCut asks TikTok to revoke its access to that account, deletes the account's tokens from Windows Credential Manager and cancels its publications that are still waiting. The account name, ID, publication history and statistics remain in the local database.</li>
+<li>If TikTok does not confirm the revocation (for example, without an internet connection), the tokens are still deleted and SkipCut tells you. In that case remove the application in the TikTok app under your security and permissions settings for apps and services. You can also remove access there at any time.</li>
 </ol>
 
 <h2>10. Deleting your data</h2>
